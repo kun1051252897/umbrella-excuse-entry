@@ -8,9 +8,9 @@ A one-sentence excuse from an umbrella that broke in the rain, built for
 make.fun's "Your Umbrella Broke in the Rain: One Sentence, Its Funniest
 Excuse" bounty.
 
-> I didn't quit in that storm; the gust flipped me inside out, filled me like a soup bowl, and after a hundred drizzles I finally took the hint and resigned.
+> In my defense, I survived a hundred drizzles, but you opened me halfway and sprinted through a puddle to your meeting, so the gust promoted me to soup bowl.
 
-155 characters, one sentence.
+156 characters, one sentence.
 
 ## Run it
 

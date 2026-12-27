@@ -2,15 +2,17 @@
 
 Writes a single sentence (200 characters or fewer) to entry.txt in the
 output directory named by MAKEFUN_OUTPUT_DIR, defaulting to /output.
-The umbrella, flipped inside out by a gust, insists it resigned.
+The umbrella pleads its case: a hundred drizzles survived, then it
+was opened halfway and sprinted through a puddle to a meeting, so
+the gust promoted it to soup bowl.
 """
 
 import os
 
 ENTRY = (
-    "I didn't quit in that storm; the gust flipped me inside out, "
-    "filled me like a soup bowl, and after a hundred drizzles I "
-    "finally took the hint and resigned."
+    "In my defense, I survived a hundred drizzles, but you opened "
+    "me halfway and sprinted through a puddle to your meeting, so "
+    "the gust promoted me to soup bowl."
 )
 
 
